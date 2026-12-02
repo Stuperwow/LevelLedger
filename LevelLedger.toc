@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: LevelLedger
+## Notes: Per-level, per-zone and per-session log of time played, XP per hour, kills, quests, deaths, reputation per faction and gold earned/spent by source, saved across logouts on every character. /ledger
+## Author: Tim
+## Version: 1.2.0
+## SavedVariables: LevelLedgerDB
+## IconTexture: Interface\AddOns\LevelLedger\LevelLedger.tga
+
+LevelLedger.lua
